@@ -1,0 +1,5 @@
+name,email,company,source
+Alex Demo,ALEX@example.com,Example Co,Web form
+Alex Duplicate,alex@example.com,Example Co,Event
+No Email,unknown,Example Co,Web form
+Sam Demo,sam@example.net,Example Studio,Event
